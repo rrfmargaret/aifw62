@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --color-background: hsl(210 20% 98%);
+  --color-foreground: hsl(210 60% 11%); /* Navy Primary */
+  
+  --color-primary: hsl(210 60% 11%); /* #0B1C2D */
+  --color-primary-foreground: hsl(0 0% 100%);
+  
+  --color-secondary: hsl(209 61% 16%); /* #102A43 */
+  --color-secondary-foreground: hsl(0 0% 100%);
+  
+  --color-accent: hsl(217 76% 50%); /* #1F6AE1 - CTA Blue */
+  --color-accent-foreground: hsl(0 0% 100%);
+  
+  --color-muted: hsl(210 40% 96%);
+  --color-muted-foreground: hsl(215 16% 47%);
+  
+  --color-card: hsl(0 0% 100%);
+  --color-card-foreground: hsl(210 60% 11%);
+  
+  --color-border: hsl(214 32% 91%);
+  --color-input: hsl(214 32% 91%);
+  
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  
+  --font-sans: 'Inter', sans-serif;
+  --font-heading: 'Poppins', sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-bold text-primary;
+  }
+}

@@ -1,0 +1,197 @@
+Build a clean, modern, high-converting landing page for a digital product using HTML + CSS only (no framework).
+
+GENERAL RULES
+
+Style: clean, minimal, professional
+
+Color palette: Navy-based
+
+Primary: #0B1C2D (navy)
+
+Secondary: #102A43
+
+Accent: #1F6AE1 (CTA blue)
+
+Background: #F8FAFC (light gray/white)
+
+Font: system font or Google Font (Inter / Poppins)
+
+Layout: max-width container, generous whitespace
+
+Mobile responsive
+
+Buttons must stand out clearly
+
+No placeholder lorem ipsum — use exact copy provided
+
+Image areas can use neutral mockup placeholders (gray box with label text)
+
+LANDING PAGE CONTENT & STRUCTURE
+PRODUCT
+
+Title: AI for Work – Panduan Praktis untuk Warga +62 (Tanpa Coding)
+
+Price: Rp 68.000
+
+SECTION 1 — PROBLEM SETUP (HERO)
+
+Headline (H1):
+Kenapa Kerjaan Kamu Terasa Makin Banyak, Tapi Waktu dan Tenaga Kamu Segitu-gitu Aja?
+
+Alternative headline (smaller, optional A/B style):
+Selesaikan Kerja Kantor 2x Lebih Cepat — Tanpa Coding, Tanpa Jadi Anak IT
+
+Sub-headline:
+Panduan praktis untuk admin, staff, dan officer Indonesia agar bisa menyelesaikan pekerjaan lebih cepat, lebih rapi, dan lebih dihargai atasan dengan bantuan AI — tanpa teori ribet dan tanpa skill teknis.
+
+Image mockup:
+Ebook mockup (Laptop + HP)
+
+Small highlight text under image:
+✓ Tanpa Coding | ✓ Siap Pakai | ✓ Konteks Kantor Indonesia
+
+Agitate bullets:
+
+Deadline makin dipercepat
+
+Standar kerja makin dinaikkan
+
+Rekan kerja yang pakai AI terlihat lebih cepat dan kompeten
+
+Kamu tidak langsung di-PHK — tapi perlahan jadi tidak relevan
+
+Strong statement (standalone):
+AI tidak mengambil pekerjaan.
+Orang yang pakai AI-lah yang mengambil posisi.
+
+CTA Button:
+👉 Saya Mau Kerja Lebih Cepat (Rp 68.000)
+
+SECTION 2 — PRESENT BENEFIT
+
+Headline:
+Yang Akan Kamu Dapatkan dari E-book AI for Work
+
+5 Benefit Points (icon + text layout):
+
+Email & laporan rapi dalam hitungan menit — bukan jam
+
+Template prompt siap pakai untuk Admin, HR, Finance, Operasional
+
+Excel tidak lagi jadi sumber stres — AI bantu logika & rumus
+
+Output terlihat lebih “pintar” di mata atasan, minim revisi
+
+Standar kerja naik tanpa nambah jam kerja
+
+SECTION 3 — PRODUCT BRIDGING
+
+Headline:
+Masalahnya Bukan Kamu Lambat — Tapi Cara Kerjanya Sudah Ketinggalan Zaman
+
+Image mockup:
+2–3 halaman isi ebook
+(Label: Prompt • Checklist • Contoh Kasus Kantor)
+
+Description paragraph:
+Sebuah panduan tanpa coding dan tanpa teori teknis, namun sangat powerful untuk memangkas kerja manual, sehingga kamu bisa kerja lebih cepat, lebih rapi, dan tetap relevan di kantor.
+
+CTA Button:
+👉 Ya, Saya Mau Ebook-nya (Rp 68.000)
+
+SECTION 4 — BONUS
+
+Headline:
+🎁 BONUS KHUSUS PEMBELI HARI INI
+
+Bonus card:
+
+Judul: 90 Prompt Penyelamat Nyata
+
+Format: PDF
+
+Harga normal: Rp 49.000
+
+Deskripsi: Prompt siap copy-paste untuk email, laporan, Excel, dan koordinasi kerja.
+
+SECTION 5 — SOCIAL PROOF
+
+Headline:
+Mereka yang Sudah Mulai Kerja dengan Standar Baru
+
+Testimonial description text:
+“Kerjaan lebih cepat selesai, revisi berkurang, dan kepala nggak seberat dulu.”
+
+Testimoni cards (2–3 short):
+
+“Sekarang laporan beres sebelum jam pulang.”
+
+“Prompt-nya kepake banget buat kerja harian.”
+
+“Kerja jadi kelihatan rapi dan profesional.”
+
+SECTION 6 — OFFER STACK
+
+Headline:
+Hitung Nilainya, Bukan Cuma Harganya
+
+Mockup image:
+Ebook utama + Bonus
+
+Value stack list:
+
+Ebook AI for Work → Rp 149.000
+
+Bonus Prompt → Rp 49.000
+
+Total value:
+TOTAL VALUE: Rp 198.000
+
+Offer text:
+Tapi khusus hari ini,
+kamu cukup investasi:
+
+❌ Rp 198.000
+✅ Rp 68.000 SEKALI BAYAR
+
+Scarcity:
+⏰ Harga Rp 68.000 hanya berlaku hari ini
+
+CTA Button:
+🔥 Amankan Sekarang – Rp 68.000
+
+SECTION 7 — HANDLING OBJECTION
+
+Paragraph content (clean, readable):
+
+Bayangkan kamu terus bekerja dengan cara lama.
+Waktu habis, energi terkuras, tapi hasil segitu-gitu saja.
+
+Padahal, AI sudah jadi standar baru di kantor — bukan keahlian eksklusif.
+
+E-book AI for Work dibuat agar kamu bisa:
+
+kerja lebih cepat
+
+tanpa coding
+
+tanpa ganti profesi
+
+Investasi Rp 68.000 tidak ada apa-apanya dibanding waktu, tenaga, dan peluang karier yang terus terbuang setiap minggu.
+
+Keputusan ada di kamu.
+Tetap kerja keras dengan cara lama — atau kerja cerdas mulai hari ini.
+
+OUTPUT REQUIREMENT
+
+Provide index.html and style.css
+
+Clean semantic HTML
+
+Clear section spacing
+
+CTA buttons reusable
+
+No unnecessary JS
+
+Generate production-ready code.
